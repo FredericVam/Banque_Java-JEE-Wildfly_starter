@@ -1,0 +1,7 @@
+com\example\habilitations\repository\UserRepository.class
+com\example\habilitations\UserResource.class
+com\example\habilitations\dto\CreateUserRequest.class
+com\example\habilitations\entity\UserEntity.class
+com\example\habilitations\RestApplication.class
+com\example\habilitations\HelloResource.class
+com\example\habilitations\service\UserService.class
